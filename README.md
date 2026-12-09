@@ -2,8 +2,6 @@
 
 An interactive business intelligence dashboard built with **Microsoft Power BI** to explore grocery item sales and outlet performance using the BlinkIT Grocery dataset.
 
-> **Project status:** Dashboard completed. The `.pbix` report file was not included in the materials used to prepare this repository. Add your actual Power BI file to the `PowerBI/` folder before publishing the repository.
-
 ## Dashboard Preview
 
 ![Blinkit Power BI Dashboard](Screenshots/dashboard_overview.png)
@@ -113,7 +111,7 @@ Blinkit-Sales-Analytics-PowerBI/
 - Add a short explanation of each Power Query cleaning step.
 - Reconcile the displayed KPI values with the source data and document verified findings.
 
-## Author
+## Developed by
 
 **Kuchi Abhinaya**
 
