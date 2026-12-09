@@ -12,6 +12,13 @@ Analyze grocery item sales across product categories, fat-content groups, outlet
 
 ## Dataset
 
+The original Blinkit Grocery dataset is provided in Excel format, along with a CSV version for convenient browser-based preview.
+
+- **[View Dataset on GitHub (CSV)](Dataset/BlinkIT_Grocery_Data.csv)**
+- **[Download Original Excel Dataset](Dataset/BlinkIT_Grocery_Data.xlsx)**
+
+The dataset contains 8,523 records and 12 columns covering product details, sales, ratings, and outlet information.
+
 - **File:** `Dataset/BlinkIT_Grocery_Data.xlsx`
 - **Worksheet:** `BlinkIT Grocery Data`
 - **Rows:** 8,523
