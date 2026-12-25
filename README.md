@@ -121,5 +121,18 @@ Blinkit-Sales-Analytics-PowerBI/
 ## Developed by
 
 **Kuchi Abhinaya**
+<p align="center">
+  <a href="https://abhinayakuchi-source.github.io/kuchi-abhinaya-portfolio/" target="_blank">
+    <img src="https://img.shields.io/badge/🌐_PORTFOLIO-Visit_My_Website-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/abhinaya-kuchi/" target="_blank">
+    <img src="https://img.shields.io/badge/LINKEDIN-Connect_With_Me-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  &nbsp;
+  <a href="https://github.com/abhinayakuchi-source" target="_blank">
+    <img src="https://img.shields.io/badge/GITHUB-Explore_My_Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
 
 A Data Analytics portfolio project demonstrating data exploration, business intelligence reporting, and interactive dashboard development using Power BI.
